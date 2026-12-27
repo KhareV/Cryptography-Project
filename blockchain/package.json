@@ -18,5 +18,8 @@
     "@openzeppelin/contracts": "^5.0.2",
     "dotenv": "^16.4.5",
     "ethers": "^6.13.1"
+  },
+  "overrides": {
+    "lodash": "^4.18.0"
   }
 }
